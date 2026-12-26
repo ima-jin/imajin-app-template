@@ -20,7 +20,7 @@
     "@ima-jin/auth": "0.8.18",
     "@ima-jin/auth-client": "0.8.18",
     "drizzle-orm": "^0.45.1",
-    "next": "^15.5.24",
+    "next": "^15.5.31",
     "postgres": "^3.4.5",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
@@ -34,7 +34,7 @@
     "autoprefixer": "^10",
     "drizzle-kit": "^0.31.9",
     "eslint": "^9",
-    "eslint-config-next": "^15.5.24",
+    "eslint-config-next": "^15.5.31",
     "jsdom": "^25",
     "postcss": "^8",
     "tailwindcss": "^3.4.0",
